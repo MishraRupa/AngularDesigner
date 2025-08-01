@@ -1,0 +1,21 @@
+/* .container-fluid  .navbar-brand{
+        position: absolute;
+    left: 5%;
+} */
+
+
+/* .container-fluid  .navbar-collapse {
+  position: absolute;
+  left: 50%;
+  /* right: 5%; 
+  top: 50%;
+  transform: translateX(-50%) translateY(-50%);
+} */
+
+.btn-white-outline-black-text:hover {
+  background-color: white;
+  color: black;
+}
+
+
+
